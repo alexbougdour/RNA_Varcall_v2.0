@@ -1,0 +1,22 @@
+# Conda environment for pipeline/RNA_Varcall_v2.0.sh
+# Create with:  conda env create -f environment.yml && conda activate rna_varcall
+#
+# Versions pinned below are those recorded in the run logs of the analysis.
+# Unpinned tools: versions used were not recorded in the logs; replace with
+# the output of `conda list -n rna_varcall` from the machine used for the analysis.
+name: rna_varcall
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - star=2.7.11b
+  - gatk4=4.6.2.0
+  - subread=2.1.1        # featureCounts
+  - openjdk=17
+  - samtools
+  - bcftools
+  - htslib               # bgzip, tabix
+  - snpeff
+  - snpsift
+  - gffread
+  - pigz

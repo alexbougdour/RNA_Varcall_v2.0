@@ -1,0 +1,9 @@
+sample,fastq_1,fastq_2
+WT,/path/to/WT_R1_001.fastq.gz,/path/to/WT_R2_001.fastq.gz
+A,/path/to/A_R1_001.fastq.gz,/path/to/A_R2_001.fastq.gz
+B,/path/to/B_R1_001.fastq.gz,/path/to/B_R2_001.fastq.gz
+C,/path/to/C_R1_001.fastq.gz,/path/to/C_R2_001.fastq.gz
+D,/path/to/D_R1_001.fastq.gz,/path/to/D_R2_001.fastq.gz
+E,/path/to/E_R1_001.fastq.gz,/path/to/E_R2_001.fastq.gz
+F,/path/to/F_R1_001.fastq.gz,/path/to/F_R2_001.fastq.gz
+G,/path/to/G_R1_001.fastq.gz,/path/to/G_R2_001.fastq.gz
