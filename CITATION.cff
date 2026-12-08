@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "RNA_Varcall v2.0: RNA-seq variant calling pipeline for Toxoplasma gondii"
+version: v1.0.0
+license: MIT
+authors:
+  - family-names: Bougdour
+    given-names: Alexandre
+    affiliation: "Institute for Advanced Biosciences (IAB), Inserm U1209, CNRS UMR 5309, Université Grenoble Alpes, Grenoble, France"
+repository-code: "https://github.com/alexbougdour/RNA_Varcall_v2.0"

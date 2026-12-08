@@ -1,0 +1,14 @@
+{
+  "title": "RNA_Varcall v2.0: RNA-seq variant calling pipeline for Toxoplasma gondii",
+  "description": "Bash pipeline (STAR two-pass alignment, GATK 4 RNA-seq short-variant calling with haploid ploidy, hard filtering, SnpEff/SnpSift annotation, featureCounts gene counts) and R scripts used to identify variants specific to drug-resistant Toxoplasma gondii clones relative to their parental line, and to plot their genomic distribution.",
+  "upload_type": "software",
+  "version": "v1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Bougdour, Alexandre",
+      "affiliation": "Institute for Advanced Biosciences (IAB), Inserm U1209, CNRS UMR 5309, Université Grenoble Alpes, Grenoble, France"
+    }
+  ],
+  "keywords": ["Toxoplasma gondii", "RNA-seq", "variant calling", "GATK", "STAR", "SnpEff", "drug resistance"]
+}
