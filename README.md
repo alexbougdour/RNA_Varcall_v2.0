@@ -1,5 +1,7 @@
 # RNA_Varcall v2.0
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24980377.svg)](https://doi.org/10.5281/zenodo.24980377)
+
 Variant calling from RNA-seq data of *Toxoplasma gondii* (haploid tachyzoites), used to identify mutations carried by drug-resistant clones relative to their parental line.
 
 The repository contains:
@@ -60,7 +62,7 @@ A variant is assigned to a clone when the clone carries an alternate allele (GT 
 
 ## Citation
 
-If you use this code, please cite: [manuscript reference, to be added] and the tools it relies on: STAR (Dobin et al., 2013), GATK (McKenna et al., 2010), SAMtools/BCFtools (Danecek et al., 2021), SnpEff and SnpSift (Cingolani et al., 2012), featureCounts (Liao et al., 2014), gffread (Pertea and Pertea, 2020), circlize (Gu et al., 2014).
+If you use this code, please cite the archived release: Bougdour A. RNA_Varcall v2.0: RNA-seq variant calling pipeline for Toxoplasma gondii (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24980377, the associated article [reference to be added], and the tools it relies on: STAR (Dobin et al., 2013), GATK (McKenna et al., 2010), SAMtools/BCFtools (Danecek et al., 2021), SnpEff and SnpSift (Cingolani et al., 2012), featureCounts (Liao et al., 2014), gffread (Pertea and Pertea, 2020), circlize (Gu et al., 2014).
 
 ## License
 
